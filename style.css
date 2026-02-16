@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Titillium Web", sans-serif;
+}
+
+body {
+    background: url("https://picsum.photos/1920/1080");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: rgba(179, 182, 182, 0.5);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.buttons {
+    margin: 40px 0;
+    display: flex;
+    gap: 30px;
+
+}
+
+
+button {
+    padding: 15px;
+    font-size: 35px;
+    cursor: pointer;
+    border: none;
+    border-radius: 13px;
+}
+
+button:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    opacity: 0.8;
+}
+
+.reset {
+    margin: 20px 50px;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #e66c34;
+    color: white;
+
+}
+
+#pedra {
+    background-color: #009C3B;
+}
+
+#papel {
+    background-color: #c50c21;
+}
+
+#tesoura {
+    background-color: #FEDF00;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+p {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.result span {
+    color: rgb(19, 121, 216);
+}
+
+
+.resultpc span {
+
+    color: #b40c6e;
+}
